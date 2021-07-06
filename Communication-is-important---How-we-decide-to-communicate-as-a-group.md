@@ -19,11 +19,9 @@ After 20 minutes definitely ask for help from the group we all have Brain farts 
 Rules for asking for help: 
 -be descriptive.
 -send screen shots
-- upload a file 
-- 
--Share Code Snippets
--Formatting Your Messages in Slack
+- [Upload and share files](https://slack.com/slack-tips/upload-and-share-files)
+
 -Taking Screenshots:
-* Windows
-* macOS
+* [Windows](https://support.microsoft.com/en-us/windows/how-to-take-and-annotate-screenshots-on-windows-10-ca08e124-cc30-2579-3e55-6db63e36fbb9)
+* [macOS](https://support.apple.com/en-us/HT201361)
  
