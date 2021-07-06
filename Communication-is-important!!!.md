@@ -1,12 +1,13 @@
 How the group wants to communicate:
-- slack
-- discord
-- teams
+- Slack
+- Discord
+- Teams
+
 This will be decided on the first meeting and relayed to all that night.
-Information will be posted Here.
-example: 
-We recommend that you download and install both the desktop and mobile applications for Slack. 
-You can. We recommend that you use this instead of the browser version of Slack. It will allow you to receive notifications without having Slack open in a browser tab.
+Information will be posted here!
+
+For example: 
+We recommend that you download and install both the desktop and mobile applications for Slack. We recommend that you use this instead of the browser version of Slack. It will allow you to receive notifications without having Slack open in a browser tab.
 NOTE: If your computer's user account has a space in it (such as "Jane Doe" instead of "JaneDoe", then see this module about creating a new user account before you install the desktop version of Slack, so that you do not need to install it twice.)
 You can also install the mobile version of Slack for iOS/Android to your mobile device(s).
 
@@ -17,8 +18,8 @@ Best Practices When Asking For Help:
 After 20 minutes definitely ask for help from the group we all have Brain farts and we forget the simplest things.
 
 Rules for asking for help: 
--be descriptive.
--send screen shots
+- Be descriptive of what you are asking about
+- Send screen shots when necessary
 - [Upload and share files](https://slack.com/slack-tips/upload-and-share-files)
 
 -Taking Screenshots:
