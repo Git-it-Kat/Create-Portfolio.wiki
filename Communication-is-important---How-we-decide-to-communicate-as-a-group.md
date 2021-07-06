@@ -20,10 +20,10 @@ Rules for asking for help:
 -be descriptive.
 -send screen shots
 - upload a file 
-Uploading and sharing files 
-Share Code Snippets
-Formatting Your Messages in Slack
-Taking Screenshots:
-Windows
-macOS
+- 
+-Share Code Snippets
+-Formatting Your Messages in Slack
+-Taking Screenshots:
+* Windows
+* macOS
  
