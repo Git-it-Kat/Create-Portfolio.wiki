@@ -2,13 +2,13 @@
 
 Steps for Setup:
 
-# 1) confirm you are an admin on your computer before attempting any setup
+1) confirm you are an admin on your computer before attempting any setup
 
-# 2) install GIT
+2) install GIT
 
-# 3) install bash
+3) install bash
 
-# 3) Visual Studio/ Visual Studio Code
+4) Visual Studio/ Visual Studio Code
 
 Development Environment:
 How to create an administrator account on your computer (Avoid having issues installing files onto your computer by confirming you are downloading and installing as an administrator).
