@@ -1,5 +1,16 @@
 # Welcome to the Create-Portfolio wiki!
- Development Environment:
+
+Steps for Setup:
+
+# 1) confirm you are an admin on your computer before attempting any setup
+
+# 2) install GIT
+
+# 3) install bash
+
+# 3) Visual Studio/ Visual Studio Code
+
+Development Environment:
 How to create an administrator account on your computer (Avoid having issues installing files onto your computer by confirming you are downloading and installing as an administrator).
 
 Mac: Instructions for[MacOs](https://support.apple.com/guide/mac-help/set-up-other-users-on-your-mac-mtusr001/mac) 
@@ -22,15 +33,5 @@ Instructions for creating a new administrative user account in macOS.
 Windows:
 Instructions for creating a new administrative user account in Windows 10.
 Follow the instructions carefully to both create a new user account and set its account type to Administrator. 
-
-This  is a rough draft 
-
-# 1) check to see if your admit
-
-# 2) install GIT
-
-# 3) install bash
-
-# 3) Visual Studio
 
 
