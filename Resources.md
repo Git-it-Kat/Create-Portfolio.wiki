@@ -7,4 +7,4 @@
 # [stack**overflow**](https://stackoverflow.com/)
 
 # [JS library](https://www.khanacademy.org/computing/computer-programming/html-css-js/using-js-libraries-in-your-webpage/a/whats-a-js-library)
-#
+# [Markup Validator w3c](https://validator.w3.org/)
