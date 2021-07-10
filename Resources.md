@@ -1,4 +1,4 @@
-# w3schools[w3schools](https://www.w3schools.com/)
+# [w3schools](https://www.w3schools.com/)
 
 # [Javascript.info](https://javascript.info/)
 
